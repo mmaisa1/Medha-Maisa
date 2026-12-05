@@ -35,7 +35,3 @@ https://github.com/mmaisa1/clinical-ai-router
 **Medical Text Classification using LLMs**  
 Clinical NLP project comparing classical ML, transformers, and zero-shot LLM approaches across 9,500+ pathology reports.  
 https://github.com/mmaisa1/Medical-Text-Classification-LLMs
-
-### Links
-
-- LinkedIn: [linkedin.com/medha-maisa](https://www.linkedin.com/in/medha-maisa/)
